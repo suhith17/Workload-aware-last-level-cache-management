@@ -1,0 +1,63 @@
+Results: (SEED = 54321 TOKENS = 50)
+  LRU                      hits=1562     misses=63        hit rate=96.12%
+  LLM-AWARE                hits=1562     misses=63        hit rate=96.12%
+
+  LLM-AWARE vs LRU: +0.00 pp
+
+
+Results: (SEED = 77777 TOKENS = 100)
+  LRU                      hits=2728     misses=3022      hit rate=47.44%
+  LLM-AWARE                hits=4239     misses=1511      hit rate=73.72%
+
+  LLM-AWARE vs LRU: +26.28 pp
+
+Results: (SEED = 11211 TOKENS = 500) 
+  LRU                      hits=3588     misses=46246     hit rate=7.20%
+  LLM-AWARE                hits=24088    misses=25746     hit rate=48.34%
+
+  LLM-AWARE vs LRU: +41.14 pp
+
+Results: (SEED = 55555 TOKENS = 500) 
+  LRU                      hits=3590     misses=44960     hit rate=7.39%
+  LLM-AWARE                hits=24341    misses=24209     hit rate=50.14%
+
+  LLM-AWARE vs LRU: +42.74 pp
+
+Results: (SEED = 33333 TOKENS = 500) 
+  LRU                      hits=3552     misses=44998     hit rate=7.32%
+  LLM-AWARE                hits=23886    misses=24664     hit rate=49.20%
+
+  LLM-AWARE vs LRU: +41.88 pp
+
+
+Results: (SEED 12345 TOKENS = 2000)
+  LRU                      hits=6761     misses=202289    hit rate=3.23%
+  LLM-AWARE                hits=97589    misses=111461    hit rate=46.68%
+
+  LLM-AWARE vs LRU: +43.45 pp
+
+
+Results: (SEED 99999 TOKENS = 5000)
+  LRU                      hits=12960    misses=517090    hit rate=2.45%
+  LLM-AWARE                hits=239975   misses=290075    hit rate=45.27%
+
+  LLM-AWARE vs LRU: +42.83 pp
+
+
+Results: (SEED 11111 TOKENS = 10,000)
+  LRU                      hits=23782    misses=1041268   hit rate=2.23%
+  LLM-AWARE                hits=500536   misses=564514    hit rate=47.00%
+
+  LLM-AWARE vs LRU: +44.76 pp
+
+Results: (SEED 98765 TOKENS = 100,000)
+  LRU                      hits=214264   misses=10480786  hit rate=2.00%
+  LLM-AWARE                hits=5011030  misses=5684020   hit rate=46.85%
+
+  LLM-AWARE vs LRU: +44.85 pp
+
+Results: (SEED 13131 TOKENS = 1,000,000)
+  LRU                      hits=2122323  misses=104872727  hit rate=1.98%
+  LLM-AWARE                hits=49161081 misses=57833969  hit rate=45.95%
+
+  LLM-AWARE vs LRU: +43.96 pp
